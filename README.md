@@ -1,4 +1,6 @@
-# AiLab-workbench
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="AiLab-workbench — Python exercises for search and data">
+</h1>
 
 <p align="center">
 
