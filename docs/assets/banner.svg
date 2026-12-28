@@ -1,11 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d"><title id="t">AiLab-workbench</title><desc id="d">An isometric maze-like campus park with a golden path winding around sculpted buildings evokes Python pathfinding and AI experiments.</desc>
-<defs><radialGradient id="bg" cx="34%" cy="39%" r="90%"><stop stop-color="#1b4665"/><stop offset=".62" stop-color="#122b43"/><stop offset="1" stop-color="#0b192b"/></radialGradient><linearGradient id="island" x2="1" y2="1"><stop stop-color="#b4d7b9"/><stop offset="1" stop-color="#538b82"/></linearGradient><linearGradient id="roof" x2="1" y2="1"><stop stop-color="#b1dde2"/><stop offset="1" stop-color="#458f9f"/></linearGradient><linearGradient id="route" x2="1" y2="0"><stop stop-color="#f8b448"/><stop offset=".48" stop-color="#fff09a"/><stop offset="1" stop-color="#ffbe53"/></linearGradient><g id="house"><path d="M0 0 63 24 108 4 45-22Z" fill="url(#roof)"/><path d="M0 0 63 24V82L0 58Z" fill="#286078"/><path d="M63 24 108 4V61L63 82Z" fill="#1c4b65"/><path d="M10 12 51 29v35L10 47Z" fill="#6099a6" opacity=".35"/><path d="M76 31 98 21v32L76 63Z" fill="#abdee1" opacity=".4"/><path d="M7 2 62 22 103 4" stroke="#b4e7e5" stroke-width="1.5" fill="none"/></g><g id="tree"><ellipse cx="0" cy="25" rx="18" ry="7" fill="#285d5f" opacity=".5"/><path d="M0 26V2" stroke="#456b4f" stroke-width="6"/><circle cy="-6" r="18" fill="#426f69"/><circle cx="-5" cy="-11" r="14" fill="#75a98c"/><circle cx="-8" cy="-15" r="8" fill="#a9cf9f"/></g><clipPath id="r"><rect width="1200" height="320" rx="20"/></clipPath></defs>
-<g clip-path="url(#r)"><rect width="1200" height="320" fill="url(#bg)"/><g fill="none" stroke="#7e9bbb" opacity=".12"><path d="M0 100 560 300M0 135 470 320M80 0 640 194M0 190 350 320M650 0 0 260M735 0 45 290M540 0 0 211"/></g><ellipse cx="305" cy="259" rx="275" ry="35" fill="#081421" opacity=".7"/>
-<path d="M48 155 304 51 599 156 343 264Z" fill="url(#island)" stroke="#a3cfc2" stroke-width="2"/><path d="M48 155 343 264V286L48 176Z" fill="#2a5f64"/><path d="M343 264 599 156V178L343 286Z" fill="#193f58"/>
-<path d="M82 166 305 77 556 167 338 245Z" fill="#569087" opacity=".43"/>
-<path d="M90 177 181 140 257 167 351 129 436 159 511 128" fill="none" stroke="#224d61" stroke-width="27" stroke-linejoin="round" stroke-linecap="round"/><path d="M90 177 181 140 257 167 351 129 436 159 511 128" fill="none" stroke="#a0bcb0" stroke-width="21" stroke-linejoin="round" stroke-linecap="round"/>
-<use href="#house" x="207" y="63"/><use href="#house" x="385" y="154"/><use href="#house" x="102" y="179" transform="translate(25 15) scale(.85)"/>
-<path d="M94 177 181 140 257 167 351 129 436 159 511 128" fill="none" stroke="#ffe36d" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" opacity=".25"/><path d="M94 177 181 140 257 167 351 129 436 159 511 128" fill="none" stroke="url(#route)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="94" cy="177" r="7" fill="#f5d45f" stroke="#fff6ad" stroke-width="2"/><circle cx="511" cy="128" r="9" fill="#fff2a0" stroke="#a77c2f" stroke-width="2"/>
-<use href="#tree" x="153" y="105"/><use href="#tree" x="131" y="114"/><use href="#tree" x="363" y="81"/><use href="#tree" x="567" y="157"/><use href="#tree" x="331" y="225"/><use href="#tree" x="306" y="231"/><circle cx="511" cy="128" r="19" stroke="#ffe291" stroke-width="2" opacity=".5" fill="none"/>
-<g font-family="Arial,Helvetica,sans-serif"><text x="644" y="141" font-size="78" font-weight="900" letter-spacing="-4" fill="#f5f7fa">AiLab</text><text x="648" y="209" font-size="61" font-weight="850" letter-spacing="-3" fill="#8fd7d7">workbench</text><text x="650" y="250" font-size="22" fill="#d4dfe8">Explore search and data with Python.</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">AiLab-workbench</title>
+  <desc id="d">The shortest route from Library to Gate costs seven via Lab and Stadium.</desc>
+  <path fill="#f5f4eb" d="M0 0h1200v300H0z"/>
+  <path fill="#192f56" d="M640 0h560v300H590z"/>
+  <g font-family="Arial, sans-serif">
+    <text x="42" y="135" font-size="64" font-weight="bold" letter-spacing="-2" fill="#192f56">AiLab-workbench</text>
+    <text x="46" y="192" font-size="31" fill="#354e75">Campus pathfinding in Python</text>
+    <g fill="none" stroke-width="6" stroke="#93aacc">
+      <path d="M699 152L810 66H989V185M810 232C1020 342 1160 253 1113 110"/>
+      <path d="M699 152L810 232L989 185L1113 110" stroke="#ffcf50" stroke-width="9"/>
+    </g>
+    <g fill="#ffcf50" stroke="#192f56" stroke-width="4">
+      <circle cx="699" cy="152" r="15"/><circle cx="810" cy="232" r="15"/>
+      <circle cx="989" cy="185" r="15"/><circle cx="1113" cy="110" r="15"/>
+      <circle cx="810" cy="66" r="13" fill="#b6ccec"/><circle cx="989" cy="66" r="13" fill="#b6ccec"/>
+    </g>
+    <g fill="#fff" font-size="22" text-anchor="middle">
+      <text x="684" y="126">Library</text><text x="810" y="40">Cafeteria</text>
+      <text x="989" y="40">Dormitory</text><text x="810" y="275">Lab</text>
+      <text x="1005" y="226">Stadium</text><text x="1113" y="83">Gate</text>
+      <text x="740" y="99">2</text><text x="900" y="55">3</text>
+      <text x="1010" y="107">5</text><text x="1098" y="262">6</text>
+      <g fill="#ffcf50" font-weight="bold">
+        <text x="740" y="216">4</text><text x="905" y="239">1</text><text x="1069" y="170">2</text>
+      </g>
+    </g>
+  </g>
+</svg>
